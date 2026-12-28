@@ -1,2 +1,12 @@
-# metal-cutting-reference-streamlit
-Metal cutting equipment reference tables (Stankotorg)
+# Справочник оборудования для резки металла
+
+Автор: Камышенко Андрей Владимирович, ООО «Станкоторг». Обновлено 28.12.2026.
+
+Многостраничное приложение Streamlit отображает статические справочные таблицы.
+
+Запуск:
+
+    pip install -r requirements.txt
+    streamlit run app.py
+
+Для Streamlit Community Cloud загрузите содержимое этой папки в репозиторий и укажите app.py как главный файл.
